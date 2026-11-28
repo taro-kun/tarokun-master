@@ -1,4 +1,73 @@
 {
   "vendorId": "tsumugufund",
-  "projects": []
+  "projects": [
+    {
+      "projectId": "tsumugufund750704d956bc4c0b",
+      "projectName": "TSUMUGU FUND.004",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-06-15T09:00:00+09:00",
+      "recruitmentEndAt": "2026-07-13T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-08-01",
+      "operationEndDate": "2027-07-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 32000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "tsumugufund8f4fe143d01c884d",
+      "projectName": "TSUMUGU FUND.003",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2025-06-02T00:00:00+09:00",
+      "recruitmentEndAt": "2025-07-28T09:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2025-08-01",
+      "operationEndDate": "2026-07-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 32000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "tsumugufund26d98f56b4fde0ee",
+      "projectName": "TSUMUGU FUND.002",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2023-02-07T00:00:00+09:00",
+      "recruitmentEndAt": null,
+      "lotteryResultAt": null,
+      "operationStartDate": "2023-04-01",
+      "operationEndDate": "2024-03-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 40000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "tsumugufund779e10669182f03c",
+      "projectName": "TSUMUGU FUND.001",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2022-11-01T12:00:00+09:00",
+      "recruitmentEndAt": null,
+      "lotteryResultAt": null,
+      "operationStartDate": "2023-01-01",
+      "operationEndDate": "2023-12-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 24000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    }
+  ]
 }
