@@ -1,4 +1,39 @@
 {
   "vendorId": "revadd",
-  "projects": []
+  "projects": [
+    {
+      "projectId": "revadd7658e671b142f599",
+      "projectName": "REVADD®第2号ファンド　中野プロジェクト",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2023-08-23T19:00:00+09:00",
+      "recruitmentEndAt": "2023-09-25T18:00:00+09:00",
+      "lotteryResultAt": "2023-09-26T00:00:00+09:00",
+      "operationStartDate": "2023-10-01",
+      "operationEndDate": "2024-07-31",
+      "plannedRedemptionDate": "2024-08-31",
+      "yieldRate": 4.0,
+      "operationPeriodValue": 10,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 105000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "revaddf7b724b7c30636e6",
+      "projectName": "REVADD®第1号ファンド　大森プロジェクト",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2022-11-24T19:00:00+09:00",
+      "recruitmentEndAt": "2022-12-15T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2023-01-01",
+      "operationEndDate": "2023-06-30",
+      "plannedRedemptionDate": "2023-07-31",
+      "yieldRate": 10.0,
+      "operationPeriodValue": 6,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 110000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    }
+  ]
 }
