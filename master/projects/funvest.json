@@ -3893,6 +3893,23 @@
       "recruitmentAmount": 120000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "funvest176f3ebd49db3e79",
+      "projectName": "Ｍ＆Ｈアセットマネジメント 収益レジデンス開発ファンド５－３号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-11-30T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-07T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-16",
+      "operationEndDate": "2027-08-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 3.6,
+      "operationPeriodValue": 9,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 80000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
