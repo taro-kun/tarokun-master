@@ -3485,6 +3485,31 @@
       "riskLevel": "middle",
       "redemptionOffsetDays": 60,
       "blogArticleUrl": null
+    },
+    {
+      "vendorId": "alterna",
+      "officialName": "ALTERNA",
+      "kana": "おるたな",
+      "displayName": "ALTERNA",
+      "aliases": [
+        "オルタナ",
+        "三井物産"
+      ],
+      "listingPageUrls": [
+        "https://app.alterna-z.com/offerings"
+      ],
+      "projectNameRemovals": [],
+      "vendorType": "other",
+      "depositTiming": "pre",
+      "bankName": "GMOあおぞらネット銀行",
+      "hasDepositAccount": "yes",
+      "withdrawFeeType": "銀行を問わず月1回まで無料、2回目以降は145円/回",
+      "withdrawFeeSameBank": null,
+      "withdrawFeeOtherBank": null,
+      "marketCategory": "prime",
+      "riskLevel": "low",
+      "redemptionOffsetDays": 30,
+      "blogArticleUrl": null
     }
   ]
 }
