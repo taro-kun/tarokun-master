@@ -3498,7 +3498,13 @@
       "listingPageUrls": [
         "https://app.alterna-z.com/offerings"
       ],
-      "projectNameRemovals": [],
+      "projectNameRemovals": [
+        "三井物産の",
+        "三井物産グループの",
+        "デジタル証券",
+        "〜",
+        "株式会社"
+      ],
       "vendorType": "other",
       "depositTiming": "pre",
       "bankName": "GMOあおぞらネット銀行",
