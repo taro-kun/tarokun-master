@@ -4798,6 +4798,23 @@
       "recruitmentAmount": 67500000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tson77f7e265f93a00f6",
+      "projectName": "SMART FUND165号（岐阜県羽島市＜3期＞）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-01T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-03T19:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-08",
+      "operationEndDate": "2027-10-07",
+      "plannedRedemptionDate": "2027-11-05",
+      "yieldRate": 6.0,
+      "operationPeriodValue": 304,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 80100000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
