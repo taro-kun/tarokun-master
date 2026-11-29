@@ -2637,22 +2637,23 @@
     },
     {
       "vendorId": "vifa",
-      "officialName": "VIFA",
+      "officialName": "おうちの再生ファンドVIFA",
       "kana": "びーふぁ",
       "displayName": "VIFA",
       "aliases": [
         "ビーファ",
         "おうちの再生ファンド",
         "おうちの再生ファンドVIFA",
-        "再生ファンド"
+        "再生ファンド",
+        "VIFA",
+        "おうち再生"
       ],
       "listingPageUrls": [
         "https://ouchinosaiseifund-vifa.jp/fund"
       ],
       "projectNameRemovals": [
         "おうちの再生ファンド",
-        "VIFA",
-        " "
+        "VIFA"
       ],
       "vendorType": "real_estate_crowdfunding",
       "depositTiming": "pre",
