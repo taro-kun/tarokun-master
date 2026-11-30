@@ -124236,6 +124236,23 @@
       "recruitmentAmount": 50000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "crowdbank7e44ab46ffbad266",
+      "projectName": "系統用蓄電池事業支援ファンド第98号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-11-30T14:00:00+09:00",
+      "recruitmentEndAt": "2026-12-09T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-11",
+      "operationEndDate": "2028-05-10",
+      "plannedRedemptionDate": "2028-06-07",
+      "yieldRate": 7.1,
+      "operationPeriodValue": 17,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 50000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
