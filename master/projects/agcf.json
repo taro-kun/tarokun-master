@@ -5083,6 +5083,23 @@
       "recruitmentAmount": 300000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcfe4e52bb9364943f8",
+      "projectName": "不動産担保ローンファンド#236（土地@台東区三筋_第2回）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-01T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-08T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-18",
+      "operationEndDate": "2027-10-29",
+      "plannedRedemptionDate": null,
+      "yieldRate": 6.0,
+      "operationPeriodValue": 10,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 14000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
