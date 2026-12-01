@@ -663,6 +663,23 @@
       "recruitmentAmount": 50240000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "lseedb13b68641ce10d4d",
+      "projectName": "LSEED#40",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-05T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T12:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-16",
+      "operationEndDate": "2027-12-15",
+      "plannedRedemptionDate": "2027-12-16",
+      "yieldRate": 4.5,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 62430000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
