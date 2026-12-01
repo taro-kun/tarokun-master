@@ -2533,6 +2533,23 @@
       "recruitmentAmount": 1242270000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "cozuchifd1b5e10bfc913cb",
+      "projectName": "東日暮里５丁目プロジェクト",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-04T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T13:00:00+09:00",
+      "lotteryResultAt": "2026-12-14T00:00:00+09:00",
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2028-10-24",
+      "plannedRedemptionDate": "2028-11-22",
+      "yieldRate": 4.5,
+      "operationPeriodValue": 22,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 941000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
