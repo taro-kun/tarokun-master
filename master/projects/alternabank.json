@@ -12076,6 +12076,23 @@
       "recruitmentAmount": 232500000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "alternabanka9f2e6dd2561c5f2",
+      "projectName": "【超短期】初回投資家応援・極ファンドID1221",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-08T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-11T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-02-12",
+      "plannedRedemptionDate": null,
+      "yieldRate": 9.9,
+      "operationPeriodValue": 1,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 17360000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
