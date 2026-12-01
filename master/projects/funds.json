@@ -11118,6 +11118,57 @@
       "recruitmentAmount": 400000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "funds0b9251a952efc6e1",
+      "projectName": "トーシンパートナーズグループの将来価値で選ぶ不動産投資ファンド #1",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-02T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-10-29",
+      "plannedRedemptionDate": "2027-11-08",
+      "yieldRate": 3.2,
+      "operationPeriodValue": 10,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 400000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "fundsd015085d64d3b077",
+      "projectName": "アスコット・デザインバリューファンド#6",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-02T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-11-30",
+      "plannedRedemptionDate": "2027-12-07",
+      "yieldRate": 3.25,
+      "operationPeriodValue": 11,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 300000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "fundsa18486b0135663a1",
+      "projectName": "RIZAPグループ ヘルスケアファンド#1",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-01T15:30:00+09:00",
+      "recruitmentEndAt": "2026-12-08T15:00:00+09:00",
+      "lotteryResultAt": "2026-12-08T00:00:00+09:00",
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-12-28",
+      "plannedRedemptionDate": "2028-01-11",
+      "yieldRate": 3.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 300000000,
+      "firstComeStartAt": "2026-12-09T19:00:00+09:00",
+      "firstComeAmount": 10000000
     }
   ]
 }
