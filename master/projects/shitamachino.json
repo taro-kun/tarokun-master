@@ -544,6 +544,23 @@
       "recruitmentAmount": 12000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "shitamachinoc1e56d38e7133c00",
+      "projectName": "下町の大家さん33号（ベルメゾン再組成）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-01T10:00:00+09:00",
+      "recruitmentEndAt": null,
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-16",
+      "operationEndDate": "2028-01-15",
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.5,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 41200000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
