@@ -636,6 +636,23 @@
       "recruitmentAmount": 540000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "goldcrowd45e1533a2aab01ad",
+      "projectName": "四日市レジデンス４棟インカム",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-07T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-18T12:00:00+09:00",
+      "lotteryResultAt": "2026-12-18T00:00:00+09:00",
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-12-24",
+      "plannedRedemptionDate": "2028-01-31",
+      "yieldRate": 10.03,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 360000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
