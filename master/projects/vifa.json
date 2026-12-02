@@ -476,6 +476,23 @@
       "recruitmentAmount": 4600000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "vifad191a803da8811db",
+      "projectName": "おうちの再生ファンドVIFA29号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-03T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-18T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-21",
+      "operationEndDate": "2027-05-20",
+      "plannedRedemptionDate": null,
+      "yieldRate": 6.0,
+      "operationPeriodValue": 5,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 30000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
