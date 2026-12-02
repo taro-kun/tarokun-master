@@ -4815,6 +4815,23 @@
       "recruitmentAmount": 80100000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tsona0cc4cb82103abf0",
+      "projectName": "SMART FUND166号（三重県四日市市塩浜駅＜3期＞）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-05T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-07T19:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-11",
+      "operationEndDate": "2027-09-10",
+      "plannedRedemptionDate": "2027-10-08",
+      "yieldRate": 6.0,
+      "operationPeriodValue": 274,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 78300000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
