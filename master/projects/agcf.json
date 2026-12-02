@@ -5100,6 +5100,23 @@
       "recruitmentAmount": 14000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcf3a57b708aba2ba59",
+      "projectName": "不動産担保ローンファンド#237（土地建物@大田区南千束）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-02T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-24",
+      "operationEndDate": "2027-12-23",
+      "plannedRedemptionDate": null,
+      "yieldRate": 7.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 210000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
