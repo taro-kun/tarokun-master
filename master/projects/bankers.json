@@ -53482,6 +53482,23 @@
       "recruitmentAmount": 30000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers34f2f4aeb6fdb2d8",
+      "projectName": "Buzzリースファンド第2-20号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-04T18:00:00+09:00",
+      "recruitmentEndAt": "2026-12-17T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-30",
+      "operationEndDate": "2027-12-30",
+      "plannedRedemptionDate": "2028-01-18",
+      "yieldRate": 6.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 42000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
