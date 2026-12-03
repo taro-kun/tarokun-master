@@ -7667,6 +7667,23 @@
       "recruitmentAmount": 202000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "ownersbookf84add508ec9d65f",
+      "projectName": "文京区千石戸建用地案件",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-04T17:00:00+09:00",
+      "recruitmentEndAt": "2026-12-15T09:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-17",
+      "operationEndDate": "2028-01-17",
+      "plannedRedemptionDate": "2028-01-20",
+      "yieldRate": 5.4,
+      "operationPeriodValue": 13,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 179000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
