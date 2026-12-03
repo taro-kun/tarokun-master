@@ -3179,6 +3179,23 @@
       "recruitmentAmount": 25020000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "rimawarikunc1bf70b0ec7fe38a",
+      "projectName": "利回りくん短期運用ファンドVol.26 アンサンブル大井（ID：197）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-07T20:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T12:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-01",
+      "operationEndDate": "2027-04-30",
+      "plannedRedemptionDate": "2027-05-31",
+      "yieldRate": 3.3,
+      "operationPeriodValue": 4,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 25540000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
