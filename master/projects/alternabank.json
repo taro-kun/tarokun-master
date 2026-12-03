@@ -12127,6 +12127,40 @@
       "recruitmentAmount": 155000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "alternabank2882d40e68954ad6",
+      "projectName": "【毎月分配】年末大感謝ファンドpart13 ID1225",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-04T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-07T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-16",
+      "operationEndDate": "2028-01-07",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.5,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 155000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "alternabank6066cbb860b560dd",
+      "projectName": "【毎月分配】年末大感謝ファンドpart12 ID1224",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-04T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-07T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-16",
+      "operationEndDate": "2027-09-24",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.2,
+      "operationPeriodValue": 9,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 155000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
