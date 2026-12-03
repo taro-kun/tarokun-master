@@ -11169,6 +11169,40 @@
       "recruitmentAmount": 300000000,
       "firstComeStartAt": "2026-12-09T19:00:00+09:00",
       "firstComeAmount": 10000000
+    },
+    {
+      "projectId": "funds4cee117927affeff",
+      "projectName": "Funds AMFCインクルージョンファンド#5",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-04T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-15T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-28",
+      "operationEndDate": "2028-12-28",
+      "plannedRedemptionDate": "2029-01-11",
+      "yieldRate": 5.6,
+      "operationPeriodValue": 24,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 520000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "funds9268d628eab1667e",
+      "projectName": "センス・トラスト・不動産担保ローンファンド#3 綾瀬市プロジェクト",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-04T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-12-28",
+      "plannedRedemptionDate": "2028-01-11",
+      "yieldRate": 4.5,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 390000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
