@@ -15317,6 +15317,23 @@
       "recruitmentAmount": 7410000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm7ef3f4af585d41f8",
+      "projectName": "卸・流通事業支援#21ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-04T18:30:00+09:00",
+      "recruitmentEndAt": "2026-12-14T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-15",
+      "operationEndDate": "2027-01-15",
+      "plannedRedemptionDate": "2027-01-20",
+      "yieldRate": 8.7,
+      "operationPeriodValue": 1,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 34220000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
