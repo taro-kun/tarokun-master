@@ -425,6 +425,23 @@
       "recruitmentAmount": 50000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "solsf2a2d9f0901e29b3",
+      "projectName": "SOLS第25号案件：上場記念ファンド④",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-09T10:00:00+09:00",
+      "recruitmentEndAt": "2026-12-11T13:00:00+09:00",
+      "lotteryResultAt": "2026-12-11T00:00:00+09:00",
+      "operationStartDate": "2026-12-23",
+      "operationEndDate": "2027-10-29",
+      "plannedRedemptionDate": "2027-11-12",
+      "yieldRate": 5.0,
+      "operationPeriodValue": 10.2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 30000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
