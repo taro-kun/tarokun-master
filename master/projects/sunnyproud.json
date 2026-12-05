@@ -51,6 +51,23 @@
       "recruitmentAmount": 10000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "sunnyproudccb0d37018ad6c0f",
+      "projectName": "SunnyProud4号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-07T15:00:00+09:00",
+      "recruitmentEndAt": "2027-01-18T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": null,
+      "operationEndDate": null,
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.0,
+      "operationPeriodValue": 6,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 10000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
