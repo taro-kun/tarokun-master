@@ -5117,6 +5117,40 @@
       "recruitmentAmount": 210000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcfb66ea8aace55ecb5",
+      "projectName": "不動産担保ローンファンド#239（土地@台東区台東）_第1回",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-09T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-16T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2028-08-24",
+      "plannedRedemptionDate": null,
+      "yieldRate": 7.0,
+      "operationPeriodValue": 20,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 100000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "agcf8c15410ff034435f",
+      "projectName": "不動産担保ローンファンド#238（土地@京都府向日市）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-07T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-16T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-12-28",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 107000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
