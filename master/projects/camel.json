@@ -1632,6 +1632,23 @@
       "operationPeriodUnit": "months",
       "recruitmentAmount": 49500,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "camelbef5b3dd05ba4b33",
+      "projectName": "CAMEL97号福島田村データセンターフェーズⅠ",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-05T09:00:00+09:00",
+      "recruitmentEndAt": "2027-01-31T22:00:00+09:00",
+      "lotteryResultAt": null,
+      "firstComeStartAt": null,
+      "operationStartDate": "2027-02-15",
+      "operationEndDate": "2027-05-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 9.8,
+      "operationPeriodValue": 3,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 29500,
+      "firstComeAmount": null
     }
   ]
 }
