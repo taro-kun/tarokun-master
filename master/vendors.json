@@ -3522,6 +3522,36 @@
       "riskLevel": "low",
       "redemptionOffsetDays": 30,
       "blogArticleUrl": null
+    },
+    {
+      "vendorId": "gokofund",
+      "officialName": "ゴコウファンド",
+      "kana": "ごこうふぁんど",
+      "displayName": "ゴコウ",
+      "aliases": [
+        "五黄",
+        "五黄ファンド",
+        "ゴコウ"
+      ],
+      "listingPageUrls": [
+        "https://www.gokofund.jp/index.php?task=projects"
+      ],
+      "projectNameRemovals": [
+        "ファンド",
+        "第",
+        "　"
+      ],
+      "vendorType": "real_estate_crowdfunding",
+      "depositTiming": "post",
+      "bankName": "楽天銀行",
+      "hasDepositAccount": "yes",
+      "withdrawFeeType": "paid",
+      "withdrawFeeSameBank": "52円",
+      "withdrawFeeOtherBank": "3万円未満：150円、3万円以上：229円",
+      "marketCategory": "unlisted",
+      "riskLevel": "middle",
+      "redemptionOffsetDays": 60,
+      "blogArticleUrl": null
     }
   ]
 }
