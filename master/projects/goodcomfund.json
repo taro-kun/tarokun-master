@@ -1,4 +1,22 @@
 {
   "vendorId": "goodcomfund",
-  "projects": []
+  "projects": [
+    {
+      "projectId": "goodcomfund9e88b903fe525396",
+      "projectName": "Good Com Fund第１号ファンド",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2020-07-01T15:00:00+09:00",
+      "recruitmentEndAt": "2020-10-09T11:00:00+09:00",
+      "lotteryResultAt": null,
+      "firstComeStartAt": null,
+      "operationStartDate": "2020-10-30",
+      "operationEndDate": "2035-10-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 4.32,
+      "operationPeriodValue": 180,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 50000000,
+      "firstComeAmount": null
+    }
+  ]
 }
