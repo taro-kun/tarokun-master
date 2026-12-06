@@ -3579,6 +3579,37 @@
       "riskLevel": "middle",
       "redemptionOffsetDays": 60,
       "blogArticleUrl": null
+    },
+    {
+      "vendorId": "renga",
+      "officialName": "renga",
+      "kana": "れんが",
+      "displayName": "レンガ",
+      "aliases": [
+        "れんが",
+        "煉瓦"
+      ],
+      "listingPageUrls": [
+        "https://renga.digitalsecurities.jp/fund/"
+      ],
+      "projectNameRemovals": [
+        "デジタル証券",
+        "「",
+        "renga",
+        "」",
+        "第"
+      ],
+      "vendorType": "real_estate_crowdfunding",
+      "depositTiming": "post",
+      "bankName": "GMOあおぞらネット銀行",
+      "hasDepositAccount": "yes",
+      "withdrawFeeType": "銀行を問わず月2回まで無料、3回目以降は165円/回",
+      "withdrawFeeSameBank": null,
+      "withdrawFeeOtherBank": null,
+      "marketCategory": "unlisted",
+      "riskLevel": "middle",
+      "redemptionOffsetDays": 90,
+      "blogArticleUrl": null
     }
   ]
 }
