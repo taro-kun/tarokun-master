@@ -4832,6 +4832,23 @@
       "recruitmentAmount": 78300000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tson72113f049ad867aa",
+      "projectName": "SMART FUND167号（愛知県碧南市宮町C棟＜第1期＞）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-08T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-10T19:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-15",
+      "operationEndDate": "2027-10-14",
+      "plannedRedemptionDate": "2027-11-12",
+      "yieldRate": 6.0,
+      "operationPeriodValue": 304,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 62300000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
