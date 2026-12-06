@@ -1,4 +1,73 @@
 {
   "vendorId": "renga",
-  "projects": []
+  "projects": [
+    {
+      "projectId": "renga35e4876e5aff3068",
+      "projectName": "デジタル証券「renga」第4号 〜東京レジデンス・セレクション（両国・馬込）〜",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-11-12T09:00:00+09:00",
+      "recruitmentEndAt": "2026-12-01T18:00:00+09:00",
+      "lotteryResultAt": "2026-12-02T00:00:00+09:00",
+      "operationStartDate": "2026-12-17",
+      "operationEndDate": "2031-12-17",
+      "plannedRedemptionDate": null,
+      "yieldRate": 3.6,
+      "operationPeriodValue": 60,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 1295000000,
+      "firstComeStartAt": "2026-11-09T12:00:00+09:00",
+      "firstComeAmount": 1295000000
+    },
+    {
+      "projectId": "rengaecf44e255078bf6f",
+      "projectName": "デジタル証券「renga」第3号 〜静鉄ホテルプレジオ京都烏丸御池〜",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-06-26T10:00:00+09:00",
+      "recruitmentEndAt": "2026-07-14T18:00:00+09:00",
+      "lotteryResultAt": "2026-07-15T00:00:00+09:00",
+      "operationStartDate": "2026-07-31",
+      "operationEndDate": "2029-07-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 6.5,
+      "operationPeriodValue": 36,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 890000000,
+      "firstComeStartAt": "2026-06-25T12:00:00+09:00",
+      "firstComeAmount": 300000000
+    },
+    {
+      "projectId": "renga448488841af13220",
+      "projectName": "デジタル証券「renga」第2号 〜レジデンス（南青山）〜",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-03-13T00:00:00+09:00",
+      "recruitmentEndAt": "2026-03-31T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-04-16",
+      "operationEndDate": "2029-04-16",
+      "plannedRedemptionDate": null,
+      "yieldRate": 4.0,
+      "operationPeriodValue": 36,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 1300000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "renga097565bc042484e9",
+      "projectName": "デジタル証券「renga」第1号 〜レジデンス（北品川）〜",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2025-09-30T00:00:00+09:00",
+      "recruitmentEndAt": "2025-12-08T23:59:00+09:00",
+      "lotteryResultAt": "2025-12-09T00:00:00+09:00",
+      "operationStartDate": "2025-12-19",
+      "operationEndDate": "2030-12-19",
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.5,
+      "operationPeriodValue": 60,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 1400000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    }
+  ]
 }
