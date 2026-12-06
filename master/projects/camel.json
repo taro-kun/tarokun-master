@@ -1615,6 +1615,23 @@
       "operationPeriodUnit": "months",
       "recruitmentAmount": 49500,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "camel31ea988a287e1bd6",
+      "projectName": "CAMEL96号 福島三春データセンター④",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-11-28T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-31T12:00:00+09:00",
+      "lotteryResultAt": null,
+      "firstComeStartAt": null,
+      "operationStartDate": "2027-02-15",
+      "operationEndDate": "2027-05-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 13,
+      "operationPeriodValue": 3,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 49500,
+      "firstComeAmount": null
     }
   ]
 }
