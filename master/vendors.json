@@ -3552,6 +3552,33 @@
       "riskLevel": "middle",
       "redemptionOffsetDays": 60,
       "blogArticleUrl": null
+    },
+    {
+      "vendorId": "goodcomfund",
+      "officialName": "Good Com Fund",
+      "kana": "ぐっどこむふぁんど",
+      "displayName": "グッドコム",
+      "aliases": [
+        "グッドコムファンド",
+        "Good Com",
+        "GoodCom Fund"
+      ],
+      "listingPageUrls": [],
+      "projectNameRemovals": [
+        "Good Com Fund",
+        "ファンド"
+      ],
+      "vendorType": "real_estate_crowdfunding",
+      "depositTiming": "post",
+      "bankName": "不明",
+      "hasDepositAccount": "no",
+      "withdrawFeeType": "不明",
+      "withdrawFeeSameBank": null,
+      "withdrawFeeOtherBank": null,
+      "marketCategory": "prime",
+      "riskLevel": "middle",
+      "redemptionOffsetDays": 60,
+      "blogArticleUrl": null
     }
   ]
 }
