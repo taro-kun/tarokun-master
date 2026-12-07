@@ -15368,6 +15368,23 @@
       "recruitmentAmount": 39340000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarmc1a876c1d710f3b7",
+      "projectName": "総合美容医療グループパートナーズ#21ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-07T17:30:00+09:00",
+      "recruitmentEndAt": "2026-12-17T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-18",
+      "operationEndDate": "2027-02-26",
+      "plannedRedemptionDate": "2027-03-05",
+      "yieldRate": 8.8,
+      "operationPeriodValue": 2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 29500000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
