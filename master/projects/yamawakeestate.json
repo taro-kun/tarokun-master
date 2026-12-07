@@ -5899,6 +5899,23 @@
       "recruitmentAmount": 101000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "yamawakeestate77405844aafc142e",
+      "projectName": "名古屋市中川区愛知町　新築レジデンスファンド",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-08T18:00:00+09:00",
+      "recruitmentEndAt": "2026-12-11T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-18",
+      "operationEndDate": "2027-03-31",
+      "plannedRedemptionDate": "2027-04-14",
+      "yieldRate": 15.0,
+      "operationPeriodValue": 3,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 140000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
