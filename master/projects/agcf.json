@@ -5151,6 +5151,57 @@
       "recruitmentAmount": 107000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcfa7cc5639b09f7d0c",
+      "projectName": "不動産担保ローンファンド#240（一棟アパート@豊島区池袋）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-08T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-10T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-21",
+      "operationEndDate": "2027-12-20",
+      "plannedRedemptionDate": null,
+      "yieldRate": 7.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 134000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "agcf0b9c240e5ecb0055",
+      "projectName": "系統用蓄電池ファンド#7（北海道十勝郡_第2回）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-08T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-24",
+      "operationEndDate": "2027-11-24",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.0,
+      "operationPeriodValue": 11,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 212800000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "agcfeda0c8d11281a502",
+      "projectName": "アイフルファンド #66",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-08T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-22T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-08",
+      "operationEndDate": "2027-06-30",
+      "plannedRedemptionDate": null,
+      "yieldRate": 1.77,
+      "operationPeriodValue": 6,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 300000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
