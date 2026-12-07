@@ -15334,6 +15334,40 @@
       "recruitmentAmount": 34220000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm21d79f3f6d0e775b",
+      "projectName": "エネルギーインフラ開発支援#9ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-07T09:00:00+09:00",
+      "recruitmentEndAt": "2026-12-17T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-18",
+      "operationEndDate": "2027-02-26",
+      "plannedRedemptionDate": "2027-03-05",
+      "yieldRate": 8.8,
+      "operationPeriodValue": 2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 41790000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm248aeb00c3fee51d",
+      "projectName": "司法書士法人グループパートナーズ#27ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-07T09:00:00+09:00",
+      "recruitmentEndAt": "2026-12-17T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-18",
+      "operationEndDate": "2027-02-26",
+      "plannedRedemptionDate": "2027-03-05",
+      "yieldRate": 8.7,
+      "operationPeriodValue": 2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 39340000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
