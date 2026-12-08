@@ -7684,6 +7684,23 @@
       "recruitmentAmount": 179000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "ownersbook3e193263be494b3b",
+      "projectName": "練馬区武蔵関レジデンス用地案件",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-09T18:00:00+09:00",
+      "recruitmentEndAt": "2026-12-23T09:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2028-01-20",
+      "plannedRedemptionDate": "2028-01-20",
+      "yieldRate": 5.4,
+      "operationPeriodValue": 13,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 145000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
