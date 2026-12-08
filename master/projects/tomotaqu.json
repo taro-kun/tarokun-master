@@ -2618,6 +2618,23 @@
       "recruitmentAmount": 16000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tomotaqu0f068977331a2555",
+      "projectName": "【トモタクMINI】トモタクCF136号（東京都大田区）",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-10T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-17T12:00:00+09:00",
+      "lotteryResultAt": "2026-12-18T00:00:00+09:00",
+      "operationStartDate": "2027-01-01",
+      "operationEndDate": "2027-06-30",
+      "plannedRedemptionDate": "2027-08-31",
+      "yieldRate": 9.0,
+      "operationPeriodValue": 6,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 139500000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
