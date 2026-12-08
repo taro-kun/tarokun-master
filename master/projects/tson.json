@@ -4849,6 +4849,23 @@
       "recruitmentAmount": 62300000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tson10d184433a644855",
+      "projectName": "SMART FUND168号（愛知県碧南市宮町AB棟＜第2期＞）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-11T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-15T19:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-21",
+      "operationEndDate": "2027-10-20",
+      "plannedRedemptionDate": "2027-11-19",
+      "yieldRate": 6.0,
+      "operationPeriodValue": 304,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 140400000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
