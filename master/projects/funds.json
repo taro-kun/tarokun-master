@@ -11203,6 +11203,40 @@
       "recruitmentAmount": 390000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "fundsb45c7ac3ad6a9280",
+      "projectName": "ミガロホールディングス 鍵のいらない暮らしファンド#4",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-09T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-28T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-08",
+      "operationEndDate": "2027-09-30",
+      "plannedRedemptionDate": "2027-10-07",
+      "yieldRate": 3.15,
+      "operationPeriodValue": 9,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 300000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "funds5e0fefbe4615ce35",
+      "projectName": "ボルテックス都市型デザイナーズマンションファンド#3",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-09T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-28T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-08",
+      "operationEndDate": "2028-06-30",
+      "plannedRedemptionDate": "2028-07-07",
+      "yieldRate": 3.65,
+      "operationPeriodValue": 18,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 300000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
