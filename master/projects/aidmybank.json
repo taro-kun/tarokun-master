@@ -816,6 +816,23 @@
       "recruitmentAmount": 63000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "aidmybank83f0e7116ac968b4",
+      "projectName": "エードＭYバンク40号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-21T13:00:00+09:00",
+      "recruitmentEndAt": null,
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-02-01",
+      "operationEndDate": "2029-01-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.5,
+      "operationPeriodValue": 24,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 85000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
