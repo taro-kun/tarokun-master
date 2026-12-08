@@ -5202,6 +5202,23 @@
       "recruitmentAmount": 300000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcfc60d34b8e70efc14",
+      "projectName": "不動産担保ローンファンド#242（土地@徳島県徳島市）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-09T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-15T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-12-24",
+      "plannedRedemptionDate": null,
+      "yieldRate": 6.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 30000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
