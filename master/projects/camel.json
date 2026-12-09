@@ -1649,6 +1649,23 @@
       "operationPeriodUnit": "months",
       "recruitmentAmount": 29500,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "camela7575be1b318c664",
+      "projectName": "CAME98号 ミュゼプラチナム宇都宮店",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-09T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-31T12:00:00+09:00",
+      "lotteryResultAt": null,
+      "firstComeStartAt": null,
+      "operationStartDate": "2027-02-15",
+      "operationEndDate": "2030-02-28",
+      "plannedRedemptionDate": null,
+      "yieldRate": 9,
+      "operationPeriodValue": 36,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 120000000,
+      "firstComeAmount": null
     }
   ]
 }
