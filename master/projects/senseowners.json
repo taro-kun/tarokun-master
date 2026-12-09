@@ -131,8 +131,8 @@
       "operationEndDate": "2027-03-23",
       "plannedRedemptionDate": "2027-04-21",
       "yieldRate": 20.0,
-      "operationPeriodValue": 90,
-      "operationPeriodUnit": "days",
+      "operationPeriodValue": 3,
+      "operationPeriodUnit": "months",
       "recruitmentAmount": 360000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
