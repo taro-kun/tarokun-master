@@ -119,6 +119,23 @@
       "recruitmentAmount": 130000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "senseowners7e2d5d5046a7054b",
+      "projectName": "No.08 大阪府岸和田市木材町PJ",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-10T17:00:00+09:00",
+      "recruitmentEndAt": "2026-12-18T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-24",
+      "operationEndDate": "2027-03-23",
+      "plannedRedemptionDate": "2027-04-21",
+      "yieldRate": 20.0,
+      "operationPeriodValue": 90,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 360000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
