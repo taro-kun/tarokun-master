@@ -2244,6 +2244,23 @@
       "recruitmentAmount": 35770000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "rimple34430da0c8452f32",
+      "projectName": "Rimple's Selection #133",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-11T18:00:00+09:00",
+      "recruitmentEndAt": "2026-12-14T18:00:00+09:00",
+      "lotteryResultAt": "2026-12-16T00:00:00+09:00",
+      "operationStartDate": "2026-12-30",
+      "operationEndDate": "2027-06-29",
+      "plannedRedemptionDate": "2027-07-31",
+      "yieldRate": 2.7,
+      "operationPeriodValue": 6,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 38360000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
