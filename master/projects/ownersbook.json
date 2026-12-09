@@ -7701,6 +7701,23 @@
       "recruitmentAmount": 145000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "ownersbookc9142f6232d4a9f8",
+      "projectName": "高円寺レジデンス用地案件",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-10T17:00:00+09:00",
+      "recruitmentEndAt": "2026-12-23T09:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2028-04-20",
+      "plannedRedemptionDate": "2028-04-20",
+      "yieldRate": 5.6,
+      "operationPeriodValue": 16,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 133000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
