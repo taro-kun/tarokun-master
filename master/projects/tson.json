@@ -4863,7 +4863,7 @@
       "yieldRate": 6.0,
       "operationPeriodValue": 304,
       "operationPeriodUnit": "days",
-      "recruitmentAmount": 140400000,
+      "recruitmentAmount": 130100000,
       "firstComeStartAt": null,
       "firstComeAmount": null
     }
