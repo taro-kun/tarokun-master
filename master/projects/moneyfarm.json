@@ -15385,6 +15385,23 @@
       "recruitmentAmount": 29500000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarmc1cd6cfd0320a098",
+      "projectName": "弁護士法人グループパートナーズ#15ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-10T18:30:00+09:00",
+      "recruitmentEndAt": "2026-12-17T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-18",
+      "operationEndDate": "2027-02-26",
+      "plannedRedemptionDate": "2027-03-05",
+      "yieldRate": 8.6,
+      "operationPeriodValue": 2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 49180000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
