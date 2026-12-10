@@ -53533,6 +53533,23 @@
       "recruitmentAmount": 20000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers7747f57e230604ef",
+      "projectName": "【定期元本償還】【メキシコペソ建て】南部メキシコマイクロファイナンス支援ファンド3_13号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-11T18:00:00+09:00",
+      "recruitmentEndAt": "2026-12-25T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-07",
+      "operationEndDate": "2028-07-31",
+      "plannedRedemptionDate": "2028-08-15",
+      "yieldRate": 10.25,
+      "operationPeriodValue": 19,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 20000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
