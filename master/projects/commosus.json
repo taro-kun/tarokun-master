@@ -2992,6 +2992,23 @@
       "recruitmentAmount": 380000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "commosusb4474fcf459d3081",
+      "projectName": "内神田プロジェクト（TRIAD FUND21号）",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-04T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-08T12:00:00+09:00",
+      "lotteryResultAt": "2026-12-09T00:00:00+09:00",
+      "operationStartDate": null,
+      "operationEndDate": null,
+      "plannedRedemptionDate": null,
+      "yieldRate": 9.0,
+      "operationPeriodValue": 18,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 800000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
