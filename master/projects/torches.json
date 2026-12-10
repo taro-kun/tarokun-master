@@ -1309,6 +1309,23 @@
       "recruitmentAmount": 2455380000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "torches949ecd74cd09e4cf",
+      "projectName": "No.77 静岡県島田市 データセンター用地ファンド",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-16T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-21T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-12-24",
+      "plannedRedemptionDate": "2028-01-07",
+      "yieldRate": 22.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 2455380000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
