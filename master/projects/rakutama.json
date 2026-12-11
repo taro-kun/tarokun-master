@@ -884,6 +884,23 @@
       "recruitmentAmount": 120000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "rakutama0e3731cd7b47a786",
+      "projectName": "らくたま53号（プラウドタワー千代田富士見）",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-14T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-17T23:59:00+09:00",
+      "lotteryResultAt": "2026-12-18T00:00:00+09:00",
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-08-19",
+      "plannedRedemptionDate": null,
+      "yieldRate": 7.0,
+      "operationPeriodValue": 238,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 200000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
