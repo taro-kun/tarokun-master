@@ -3927,6 +3927,23 @@
       "recruitmentAmount": 100000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "funvestc3214f9763d877cb",
+      "projectName": "ＮＳＧホールディングス 新潟イノベーションファンド１０－２号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-16T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-23T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-05",
+      "operationEndDate": "2027-10-29",
+      "plannedRedemptionDate": null,
+      "yieldRate": 3.75,
+      "operationPeriodValue": 10,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 70000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
