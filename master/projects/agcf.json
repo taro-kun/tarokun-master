@@ -5304,6 +5304,23 @@
       "recruitmentAmount": 278000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcf166a78b3d9ccbaae",
+      "projectName": "不動産担保ローンファンド#250（一棟アパート@岐阜県岐阜市）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-14T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-17T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-28",
+      "operationEndDate": "2027-12-27",
+      "plannedRedemptionDate": null,
+      "yieldRate": 7.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 56900000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
