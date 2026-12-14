@@ -3010,22 +3010,5 @@
       "firstComeStartAt": null,
       "firstComeAmount": null
     },
-    {
-      "projectId": "commosus4eff3e5144a72700",
-      "projectName": "系統用蓄電池プロジェクト＃4（TRIAD FUND22号）",
-      "applicationMethod": "lottery",
-      "recruitmentStartAt": "2026-12-14T16:00:00+09:00",
-      "recruitmentEndAt": "2026-12-17T12:00:00+09:00",
-      "lotteryResultAt": "2026-12-17T00:00:00+09:00",
-      "firstComeStartAt": null,
-      "operationStartDate": "2026-12-28",
-      "operationEndDate": "2027-12-28",
-      "plannedRedemptionDate": null,
-      "yieldRate": 7.5,
-      "operationPeriodValue": 12,
-      "operationPeriodUnit": "months",
-      "recruitmentAmount": 450000000,
-      "firstComeAmount": null
-    }
   ]
 }
