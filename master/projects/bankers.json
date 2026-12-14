@@ -53618,6 +53618,23 @@
       "recruitmentAmount": 140000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers60c5ea9156f2f2d6",
+      "projectName": "【円建て】【海外】短期3ヶ月ファンド第1-42号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-14T18:00:00+09:00",
+      "recruitmentEndAt": "2026-12-23T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-07",
+      "operationEndDate": "2027-03-31",
+      "plannedRedemptionDate": "2027-04-14",
+      "yieldRate": 9.0,
+      "operationPeriodValue": 3,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 100000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
