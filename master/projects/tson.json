@@ -4866,6 +4866,23 @@
       "recruitmentAmount": 130100000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tsonc0382684bdf6d2d3",
+      "projectName": "SMART FUND169号（東京都江戸川区篠崎駅Ⅱ）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-16T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-18T19:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-24",
+      "operationEndDate": "2027-08-23",
+      "plannedRedemptionDate": "2027-09-22",
+      "yieldRate": 5.9,
+      "operationPeriodValue": 243,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 66400000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
