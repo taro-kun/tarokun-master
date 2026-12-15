@@ -12246,6 +12246,23 @@
       "recruitmentAmount": 19220000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "alternabankbf4e8bc5e03adf11",
+      "projectName": "【元利金一括返済】投資デビュー応援・昇ファンドID1230",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-16T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-27T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-08",
+      "operationEndDate": "2027-06-11",
+      "plannedRedemptionDate": null,
+      "yieldRate": 7.0,
+      "operationPeriodValue": 5,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 62000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
