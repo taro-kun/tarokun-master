@@ -11237,6 +11237,23 @@
       "recruitmentAmount": 300000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "fundsf518dac90a4f859c",
+      "projectName": "GA technologies プライム上場応援ファンド#1",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-16T19:00:00+09:00",
+      "recruitmentEndAt": "2027-01-05T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-18",
+      "operationEndDate": "2027-07-30",
+      "plannedRedemptionDate": "2027-08-06",
+      "yieldRate": 2.75,
+      "operationPeriodValue": 6,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 400000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
