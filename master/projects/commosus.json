@@ -3026,6 +3026,23 @@
       "recruitmentAmount": 450000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "commosus3b06575dc2e202af",
+      "projectName": "Tetra Finance 事業ファンド#4（COMMOSUSファンド174号）",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-16T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-22T14:00:00+09:00",
+      "lotteryResultAt": "2026-12-23T00:00:00+09:00",
+      "operationStartDate": null,
+      "operationEndDate": null,
+      "plannedRedemptionDate": null,
+      "yieldRate": 7.0,
+      "operationPeriodValue": 10,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 300000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
