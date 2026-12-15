@@ -1683,6 +1683,23 @@
       "operationPeriodUnit": "months",
       "recruitmentAmount": 51000000,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "camel34aff431aa889a70",
+      "projectName": "CAMEL100号 福島浪江データセンターフェーズⅠ後期",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-12T13:00:00+09:00",
+      "recruitmentEndAt": "2027-01-31T22:00:00+09:00",
+      "lotteryResultAt": null,
+      "firstComeStartAt": null,
+      "operationStartDate": "2027-03-15",
+      "operationEndDate": "2027-06-30",
+      "plannedRedemptionDate": null,
+      "yieldRate": 20,
+      "operationPeriodValue": 3,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 4760,
+      "firstComeAmount": null
     }
   ]
 }
