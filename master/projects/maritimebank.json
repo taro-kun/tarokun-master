@@ -442,6 +442,23 @@
       "operationPeriodUnit": "months",
       "recruitmentAmount": 100000000,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "maritimebank091e945f7efeb774",
+      "projectName": "冷蔵船53号ファンド",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-15T00:00:00+09:00",
+      "recruitmentEndAt": "2026-12-21T10:00:00+09:00",
+      "lotteryResultAt": "2026-12-22T00:00:00+09:00",
+      "operationStartDate": null,
+      "operationEndDate": null,
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.19,
+      "operationPeriodValue": 36,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 37400000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
