@@ -2550,6 +2550,23 @@
       "recruitmentAmount": 941000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "cozuchia8394b654e3f287c",
+      "projectName": "外苑前駅前 1棟ビル追加取得",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-19T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-25T13:00:00+09:00",
+      "lotteryResultAt": "2026-12-25T00:00:00+09:00",
+      "operationStartDate": "2027-01-15",
+      "operationEndDate": "2028-09-25",
+      "plannedRedemptionDate": "2028-10-25",
+      "yieldRate": 10.0,
+      "operationPeriodValue": 20,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 3465000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
