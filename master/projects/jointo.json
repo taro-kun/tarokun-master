@@ -707,6 +707,23 @@
       "operationPeriodValue": 6,
       "operationPeriodUnit": "months",
       "recruitmentAmount": 21700000
+    },
+    {
+      "projectId": "jointo7db4c3b5854ab56a",
+      "projectName": "SPC型アルファアセットファンド2号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2027-01-25T12:00:00+09:00",
+      "recruitmentEndAt": "2027-02-09T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-03-01",
+      "operationEndDate": "2030-02-28",
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.0,
+      "operationPeriodValue": 36,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 801100000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
