@@ -15419,6 +15419,23 @@
       "recruitmentAmount": 49500000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarmfc4729d5b1a2ea07",
+      "projectName": "建築・施工事業者支援#31ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-17T18:30:00+09:00",
+      "recruitmentEndAt": "2026-12-24T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-02-26",
+      "plannedRedemptionDate": "2027-03-05",
+      "yieldRate": 8.7,
+      "operationPeriodValue": 2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 39890000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
