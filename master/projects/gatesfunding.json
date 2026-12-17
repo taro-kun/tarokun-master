@@ -595,6 +595,23 @@
       "recruitmentAmount": 235790000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "gatesfunding3f5d88961099b15d",
+      "projectName": "GATES FUNDING 36号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-19T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-23T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-28",
+      "operationEndDate": "2027-04-27",
+      "plannedRedemptionDate": null,
+      "yieldRate": 14.0,
+      "operationPeriodValue": 4,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 53580000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
