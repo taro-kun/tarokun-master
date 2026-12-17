@@ -3944,6 +3944,23 @@
       "recruitmentAmount": 70000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "funvestb03669f3fe44714a",
+      "projectName": "ひなご 東葛西マンション開発ファンド１－１号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-18T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-25T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-05",
+      "operationEndDate": "2028-01-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 3.7,
+      "operationPeriodValue": 13,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 80000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
