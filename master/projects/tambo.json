@@ -221,6 +221,23 @@
       "recruitmentAmount": 15000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tamboe02f67dd66c6ec91",
+      "projectName": "TAMBO 横浜御所山プロジェクト",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2027-01-08T09:00:00+09:00",
+      "recruitmentEndAt": "2027-01-18T13:00:00+09:00",
+      "lotteryResultAt": "2027-01-19T00:00:00+09:00",
+      "operationStartDate": "2027-02-01",
+      "operationEndDate": "2027-09-30",
+      "plannedRedemptionDate": "2027-10-06",
+      "yieldRate": 9.6,
+      "operationPeriodValue": 242,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 83000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
