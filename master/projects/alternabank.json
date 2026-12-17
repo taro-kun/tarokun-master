@@ -12314,6 +12314,40 @@
       "recruitmentAmount": 217000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "alternabankbf43bb76dcc10ad4",
+      "projectName": "【3ヶ月毎分配】国内中長期運用型ID1238",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-18T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-05T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-14",
+      "operationEndDate": "2028-06-30",
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.5,
+      "operationPeriodValue": 17,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 208910000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "alternabank8623f9dd977f1f12",
+      "projectName": "【3ヶ月毎分配】長野系統用蓄電所担保ローンファンドID1234",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-18T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-05T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-14",
+      "operationEndDate": "2028-06-30",
+      "plannedRedemptionDate": null,
+      "yieldRate": 9.0,
+      "operationPeriodValue": 17,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 222410000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
