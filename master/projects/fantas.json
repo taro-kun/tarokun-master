@@ -4845,6 +4845,23 @@
       "recruitmentAmount": 72000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "fantas3f40bfe19072b7e2",
+      "projectName": "FANTASファンド２８６号(※抽選方式)",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-18T19:00:00+09:00",
+      "recruitmentEndAt": "2026-12-21T08:59:00+09:00",
+      "lotteryResultAt": "2026-12-21T00:00:00+09:00",
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-05-25",
+      "plannedRedemptionDate": null,
+      "yieldRate": 4.0,
+      "operationPeriodValue": 5,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 70020000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
