@@ -1,4 +1,22 @@
 {
   "vendorId": "fudosancfpro",
-  "projects": []
+  "projects": [
+    {
+      "projectId": "fudosancfprodf7b30f30f57198d",
+      "projectName": "東久留米市柳窪・空き家再生バリューアップファンド【抽選式】",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-08-27T16:00:00+09:00",
+      "recruitmentEndAt": "2026-09-27T23:59:00+09:00",
+      "lotteryResultAt": "2026-09-28T00:00:00+09:00",
+      "operationStartDate": "2026-10-09",
+      "operationEndDate": "2027-04-08",
+      "plannedRedemptionDate": "2027-04-30",
+      "yieldRate": 7.0,
+      "operationPeriodValue": 6,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 7000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    }
+  ]
 }
