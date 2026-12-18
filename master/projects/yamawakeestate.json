@@ -5916,6 +5916,23 @@
       "recruitmentAmount": 140000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "yamawakeestate29a3b9b8c42745b7",
+      "projectName": "長野・上高井　系統用蓄電池用地　EXITファンドⅡ",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-19T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-23T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-28",
+      "operationEndDate": "2027-04-28",
+      "plannedRedemptionDate": "2027-05-31",
+      "yieldRate": 20.0,
+      "operationPeriodValue": 4,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 278000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
