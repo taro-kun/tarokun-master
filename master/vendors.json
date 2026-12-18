@@ -3635,6 +3635,36 @@
       "riskLevel": "middle",
       "redemptionOffsetDays": 30,
       "blogArticleUrl": null
+    },
+    {
+      "vendorId": "fudosancfpro",
+      "officialName": "不動産クラファンPRO",
+      "kana": "ふどうさんくらふぁんぷろ",
+      "displayName": "不動産プロ",
+      "aliases": [
+        "不動産PRO",
+        "不動産クラファンプロ",
+        "クラファンPRO",
+        "クラファンプロ"
+      ],
+      "listingPageUrls": [
+        "https://client.fudosan-cfpro.jp/#/opportunities"
+      ],
+      "projectNameRemovals": [
+        "ファンド",
+        "【抽選式】"
+      ],
+      "vendorType": "real_estate_crowdfunding",
+      "depositTiming": "post",
+      "bankName": "GMOあおぞらネット銀行",
+      "hasDepositAccount": "no",
+      "withdrawFeeType": "paid",
+      "withdrawFeeSameBank": "無料",
+      "withdrawFeeOtherBank": "130円",
+      "marketCategory": "unlisted",
+      "riskLevel": "middle",
+      "redemptionOffsetDays": 30,
+      "blogArticleUrl": null
     }
   ]
 }
