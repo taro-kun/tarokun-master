@@ -17,6 +17,23 @@
       "recruitmentAmount": 7000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "fudosancfpro3732f147c7e600f2",
+      "projectName": "2号案件　港区白金（匿名組合型）バリューアッププロジェクト",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-23T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-17T23:59:00+09:00",
+      "lotteryResultAt": "2027-01-18T00:00:00+09:00",
+      "operationStartDate": "2027-01-22",
+      "operationEndDate": "2028-01-21",
+      "plannedRedemptionDate": "2028-03-31",
+      "yieldRate": 5.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 15000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
