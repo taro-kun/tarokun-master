@@ -5355,6 +5355,23 @@
       "recruitmentAmount": 120000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcfef37dcb356e589d9",
+      "projectName": "不動産担保ローンファンド#254（土地@葉山エリア）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-21T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-29T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-08",
+      "operationEndDate": "2029-01-05",
+      "plannedRedemptionDate": null,
+      "yieldRate": 8.0,
+      "operationPeriodValue": 24,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 100000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
