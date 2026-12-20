@@ -15436,6 +15436,23 @@
       "recruitmentAmount": 39890000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm471f139e7dddaf3e",
+      "projectName": "エネルギーインフラ開発支援#10ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-19T18:00:00+09:00",
+      "recruitmentEndAt": "2026-12-24T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-25",
+      "operationEndDate": "2027-02-26",
+      "plannedRedemptionDate": "2027-03-05",
+      "yieldRate": 8.8,
+      "operationPeriodValue": 2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 39400000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
