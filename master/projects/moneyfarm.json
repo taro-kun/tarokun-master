@@ -15453,6 +15453,23 @@
       "recruitmentAmount": 39400000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm87e8a2c7a4857457",
+      "projectName": "スタートアップ企業支援#133ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-21T18:30:00+09:00",
+      "recruitmentEndAt": "2026-12-27T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-28",
+      "operationEndDate": "2027-01-29",
+      "plannedRedemptionDate": "2027-02-05",
+      "yieldRate": 8.7,
+      "operationPeriodValue": 1,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 20840000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
