@@ -53652,6 +53652,23 @@
       "recruitmentAmount": 20000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers4586b424ca9de6ed",
+      "projectName": "【メキシコペソ建て】メキシコ女性起業家支援ファンド5_3号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-21T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-08T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-21",
+      "operationEndDate": "2027-10-31",
+      "plannedRedemptionDate": "2027-11-15",
+      "yieldRate": 9.59,
+      "operationPeriodValue": 9,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 20000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
