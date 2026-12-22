@@ -53669,6 +53669,57 @@
       "recruitmentAmount": 20000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers5742fe3f79f046ca",
+      "projectName": "【円建て】ポーランド個人向け金融事業者ファンド2_17号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-23T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-08T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-21",
+      "operationEndDate": "2028-01-31",
+      "plannedRedemptionDate": "2028-02-15",
+      "yieldRate": 9.4,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 40000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers0ed911f296836f35",
+      "projectName": "ソーラー発電所担保融資ファンド1-2号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-23T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-10T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-21",
+      "operationEndDate": "2027-06-30",
+      "plannedRedemptionDate": "2027-07-14",
+      "yieldRate": 8.0,
+      "operationPeriodValue": 5,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 101520000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers28c076aea1519d5a",
+      "projectName": "サンライフの大分県杵築市蓄電所ファンド1-2号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-23T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-10T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-21",
+      "operationEndDate": "2027-12-30",
+      "plannedRedemptionDate": "2028-01-18",
+      "yieldRate": 11.1,
+      "operationPeriodValue": 11,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 100000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
