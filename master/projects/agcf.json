@@ -5372,6 +5372,23 @@
       "recruitmentAmount": 100000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcff382c4188c283e3f",
+      "projectName": "不動産担保ローンファンド#253（土地建物@世田谷区_第3回）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-22T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-05T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-15",
+      "operationEndDate": "2028-09-27",
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.0,
+      "operationPeriodValue": 20,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 268700000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
