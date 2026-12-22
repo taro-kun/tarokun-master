@@ -4900,6 +4900,23 @@
       "recruitmentAmount": 146700000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tson43356173db5bdb61",
+      "projectName": "SMART FUND171号（愛知県碧南市城山町＜第2期＞）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-25T12:00:00+09:00",
+      "recruitmentEndAt": "2026-12-27T19:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-30",
+      "operationEndDate": "2027-10-29",
+      "plannedRedemptionDate": "2027-11-29",
+      "yieldRate": 6.0,
+      "operationPeriodValue": 304,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 35700000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
