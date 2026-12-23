@@ -53720,6 +53720,23 @@
       "recruitmentAmount": 100000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "bankersf23d358b437db9d5",
+      "projectName": "【毎月分配型】【円建て】インドネシアデジタル金融サービス事業支援ファンド第4-30号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-24T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-03T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-15",
+      "operationEndDate": "2027-12-30",
+      "plannedRedemptionDate": "2028-01-18",
+      "yieldRate": 10.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 100000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
