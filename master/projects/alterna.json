@@ -425,6 +425,23 @@
       "recruitmentAmount": 1472000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "alternad9c85e611d2ccf43",
+      "projectName": "霞ヶ関キャピタルのデジタル証券～大阪・ホテル開発～",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-24T07:00:00+09:00",
+      "recruitmentEndAt": "2027-01-19T13:00:00+09:00",
+      "lotteryResultAt": "2027-01-20T00:00:00+09:00",
+      "operationStartDate": "2027-01-29",
+      "operationEndDate": "2032-01-31",
+      "plannedRedemptionDate": null,
+      "yieldRate": 5.0,
+      "operationPeriodValue": 60,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 1990000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
