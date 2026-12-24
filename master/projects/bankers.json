@@ -53737,6 +53737,40 @@
       "recruitmentAmount": 100000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers53e23b36301c7ecb",
+      "projectName": "【円建て】モンゴルフィンテック事業者ファンド3号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-25T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-08T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-21",
+      "operationEndDate": "2028-01-31",
+      "plannedRedemptionDate": "2028-02-15",
+      "yieldRate": 7.5,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 20000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "bankers2999830a1e386d45",
+      "projectName": "水力発電事業支援ファンド1-1号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-25T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-06T18:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-25",
+      "operationEndDate": "2027-11-30",
+      "plannedRedemptionDate": "2027-12-14",
+      "yieldRate": 8.0,
+      "operationPeriodValue": 10,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 50000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
