@@ -15470,6 +15470,40 @@
       "recruitmentAmount": 20840000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm30485fb103f5252c",
+      "projectName": "成長企業事業拡大支援#419ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-24T18:30:00+09:00",
+      "recruitmentEndAt": "2026-12-28T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-29",
+      "operationEndDate": "2027-01-29",
+      "plannedRedemptionDate": "2027-02-05",
+      "yieldRate": 8.7,
+      "operationPeriodValue": 1,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 26800000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm6c7bb026d5234416",
+      "projectName": "成長企業事業拡大支援#420ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-24T18:30:00+09:00",
+      "recruitmentEndAt": "2026-12-29T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2026-12-30",
+      "operationEndDate": "2027-01-29",
+      "plannedRedemptionDate": "2027-02-05",
+      "yieldRate": 8.5,
+      "operationPeriodValue": 1,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 6750000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
