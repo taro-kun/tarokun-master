@@ -7735,6 +7735,23 @@
       "recruitmentAmount": 270000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "ownersbook2b5962db7300e11a",
+      "projectName": "浅草橋商業ビル案件",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-25T17:00:00+09:00",
+      "recruitmentEndAt": "2027-01-27T09:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-29",
+      "operationEndDate": "2028-02-20",
+      "plannedRedemptionDate": "2028-02-20",
+      "yieldRate": 5.9,
+      "operationPeriodValue": 13,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 1000000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
