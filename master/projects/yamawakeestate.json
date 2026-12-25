@@ -5933,6 +5933,23 @@
       "recruitmentAmount": 278000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "yamawakeestatebf2f0c90a5b7722a",
+      "projectName": "兵庫・丹波　系統用蓄電池用地　EXITファンド／リセール",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2026-12-29T18:00:00+09:00",
+      "recruitmentEndAt": "2027-01-03T23:59:00+09:00",
+      "lotteryResultAt": "2027-01-04T00:00:00+09:00",
+      "operationStartDate": "2027-01-12",
+      "operationEndDate": "2027-03-31",
+      "plannedRedemptionDate": "2027-03-31",
+      "yieldRate": 34.1,
+      "operationPeriodValue": 3,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 312440000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
