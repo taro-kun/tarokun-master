@@ -4917,6 +4917,23 @@
       "recruitmentAmount": 35700000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tsone44878028893ca8d",
+      "projectName": "「AI勝率一番180」52号（愛知県大府市桃山町＜第1期＞）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-28T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-04T19:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-07",
+      "operationEndDate": "2027-07-05",
+      "plannedRedemptionDate": "2027-08-05",
+      "yieldRate": 5.5,
+      "operationPeriodValue": 180,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 76400000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
