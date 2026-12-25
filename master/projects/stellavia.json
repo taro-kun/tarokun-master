@@ -221,6 +221,23 @@
       "recruitmentAmount": 370000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "stellavia85815ad472472262",
+      "projectName": "通天閣西48『206号室』",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2027-01-07T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-13T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-18",
+      "operationEndDate": "2028-01-17",
+      "plannedRedemptionDate": "2028-01-18",
+      "yieldRate": 10.0,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 41400000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
