@@ -3961,6 +3961,40 @@
       "recruitmentAmount": 80000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "funvestccc3c88b452dc042",
+      "projectName": "新潟アルビレックスBB応援ファンド７－１号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2027-01-08T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-15T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-26",
+      "operationEndDate": "2027-10-29",
+      "plannedRedemptionDate": null,
+      "yieldRate": 3.85,
+      "operationPeriodValue": 9,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 30000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "funvest56660cf625b561eb",
+      "projectName": "イー・コネクション 高田馬場マンション開発ファンド１－１号",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2027-01-05T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-12T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-21",
+      "operationEndDate": "2027-11-30",
+      "plannedRedemptionDate": null,
+      "yieldRate": 4.0,
+      "operationPeriodValue": 10,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 160000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
