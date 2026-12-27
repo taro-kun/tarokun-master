@@ -1326,6 +1326,23 @@
       "recruitmentAmount": 2455380000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "torches34445ad2ab7979b8",
+      "projectName": "No.78 佐賀県嬉野市 データセンター用地ファンド",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2027-01-05T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-12T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-15",
+      "operationEndDate": "2028-01-14",
+      "plannedRedemptionDate": "2028-01-28",
+      "yieldRate": 23.5,
+      "operationPeriodValue": 12,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 2455830000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
