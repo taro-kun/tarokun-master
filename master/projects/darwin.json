@@ -901,6 +901,23 @@
       "recruitmentAmount": 479700000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "darwin01c5c867937b55e0",
+      "projectName": "お年玉キャンペーン付き★DARWIN funding 開発型51号",
+      "applicationMethod": "lottery",
+      "recruitmentStartAt": "2027-01-01T09:00:00+09:00",
+      "recruitmentEndAt": "2027-01-08T17:00:00+09:00",
+      "lotteryResultAt": "2027-01-09T00:00:00+09:00",
+      "operationStartDate": "2027-02-01",
+      "operationEndDate": "2028-10-31",
+      "plannedRedemptionDate": "2028-11-29",
+      "yieldRate": 7.5,
+      "operationPeriodValue": 21,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 288900000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
