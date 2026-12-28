@@ -3043,6 +3043,23 @@
       "recruitmentAmount": 300000000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "commosus6b62f59cf8810a56",
+      "projectName": "用賀プロジェクト（COMMOSUSファンド175号）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2027-01-07T12:30:00+09:00",
+      "recruitmentEndAt": "2027-01-13T15:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": null,
+      "operationEndDate": null,
+      "plannedRedemptionDate": null,
+      "yieldRate": 6.0,
+      "operationPeriodValue": 8,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 300000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
