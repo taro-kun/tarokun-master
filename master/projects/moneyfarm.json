@@ -15572,6 +15572,23 @@
       "recruitmentAmount": 19880000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm42b4640b3a8a2147",
+      "projectName": "【小口分散債権】SaaSビジネス成長支援#68ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-28T18:30:00+09:00",
+      "recruitmentEndAt": "2027-01-03T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-04",
+      "operationEndDate": "2027-02-26",
+      "plannedRedemptionDate": "2027-03-05",
+      "yieldRate": 8.5,
+      "operationPeriodValue": 2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 5920000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
