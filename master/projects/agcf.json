@@ -5389,6 +5389,23 @@
       "recruitmentAmount": 268700000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "agcff2f0e4e4780a5342",
+      "projectName": "不動産担保ローンファンド#255（土地@神奈川県愛甲郡）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-29T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-12T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-22",
+      "operationEndDate": "2027-09-21",
+      "plannedRedemptionDate": null,
+      "yieldRate": 7.0,
+      "operationPeriodValue": 8,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 55000000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
