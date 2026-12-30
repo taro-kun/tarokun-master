@@ -15589,6 +15589,40 @@
       "recruitmentAmount": 5920000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarmccf9a43ae51bc131",
+      "projectName": "建築・施工事業者支援#32ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-30T08:00:00+09:00",
+      "recruitmentEndAt": "2027-01-06T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-07",
+      "operationEndDate": "2027-02-26",
+      "plannedRedemptionDate": "2027-03-05",
+      "yieldRate": 8.7,
+      "operationPeriodValue": 2,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 27390000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
+    },
+    {
+      "projectId": "moneyfarm80d219badc41466c",
+      "projectName": "【小口分散債権】DX人材ビジネス成長支援ファームチケット",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2026-12-30T07:00:00+09:00",
+      "recruitmentEndAt": "2027-01-05T23:59:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-06",
+      "operationEndDate": "2027-01-29",
+      "plannedRedemptionDate": "2027-02-05",
+      "yieldRate": 8.7,
+      "operationPeriodValue": 1,
+      "operationPeriodUnit": "months",
+      "recruitmentAmount": 24860000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
