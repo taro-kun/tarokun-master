@@ -4934,6 +4934,23 @@
       "recruitmentAmount": 76400000,
       "firstComeStartAt": null,
       "firstComeAmount": null
+    },
+    {
+      "projectId": "tson1ce2481cd18de5bb",
+      "projectName": "SMART FUND172号（愛知県豊田市越戸駅C棟＜第2期＞）",
+      "applicationMethod": "first_come",
+      "recruitmentStartAt": "2027-01-05T12:00:00+09:00",
+      "recruitmentEndAt": "2027-01-08T19:00:00+09:00",
+      "lotteryResultAt": null,
+      "operationStartDate": "2027-01-15",
+      "operationEndDate": "2027-11-14",
+      "plannedRedemptionDate": "2027-12-14",
+      "yieldRate": 6.0,
+      "operationPeriodValue": 304,
+      "operationPeriodUnit": "days",
+      "recruitmentAmount": 81100000,
+      "firstComeStartAt": null,
+      "firstComeAmount": null
     }
   ]
 }
